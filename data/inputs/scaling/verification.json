@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "raw_steps": 960,
+  "measured_steps": 600,
+  "model_seed_length_configurations": 120,
+  "curve_points": 24,
+  "aggregation": "Five within-seed medians; mean and sample SD across seeds",
+  "checks": [
+    "Every model/seed/length present exactly once",
+    "All measured durations positive",
+    "Losses and gradient norms finite",
+    "Warm-up steps excluded from summaries",
+    "Medians and mean/sample SD independently recomputed",
+    "Configuration timestamps are sequential without overlap",
+    "Benchmark script hash matches protocol"
+  ]
+}

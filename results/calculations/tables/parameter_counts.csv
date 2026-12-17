@@ -1,0 +1,6 @@
+model,parameters
+transformer,30092
+time_transformer,30156
+baft_latent,30156
+baft_accounting,30156
+baft_full,30156

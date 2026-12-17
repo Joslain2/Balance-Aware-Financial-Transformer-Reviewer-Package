@@ -1,0 +1,23 @@
+% Preamble: \usepackage{booktabs,graphicx}
+% Preamble: \usepackage[table]{xcolor}
+\begin{table}[htbp]
+\centering
+\begingroup
+\definecolor{paperGreen}{HTML}{E2F1EA}
+\caption{Neural settings. Attention and feed-forward settings apply to Transformers; the GRU uses one layer of width 48.}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{ll}
+\toprule
+Setting & Value \\
+\midrule
+History / hidden width / layers & 100 / 48 / 1 \\
+Attention heads / feed-forward width / dropout & 4 / 96 / 0.10 \\
+Optimizer / learning rate / weight decay & AdamW / 7 \(\times\) \(10^{-4}\) / \(10^{-4}\) \\
+Adam (\(\beta_1\), \(\beta_2\)) / \(\varepsilon\) & (0.9, 0.999) / \(10^{-8}\) \\
+Batch size / epochs / gradient-norm clipping & 512 / 8 / 2.0 \\
+Service-label smoothing / independent seeds & 0.01 / 5 \\
+\bottomrule
+\end{tabular}
+\endgroup
+\end{table}

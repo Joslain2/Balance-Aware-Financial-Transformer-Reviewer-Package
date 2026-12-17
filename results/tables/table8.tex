@@ -1,0 +1,23 @@
+% Preamble: \usepackage{booktabs,graphicx}
+% Preamble: \usepackage[table]{xcolor}
+\begin{table}[htbp]
+\centering
+\begingroup
+\definecolor{paperGreen}{HTML}{E2F1EA}
+\color{blue}
+\arrayrulecolor{blue}
+\caption{Accounting mismatches for selected services predicted as debits, before automatic balance correction. Positive and negative mismatches exceed the study’s tolerance. Values are means over five training runs. Each model’s predicted-debit group may contain different test examples. Signed means are in dataset units.}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrr}
+\toprule
+Measure & Transformer & BAFT full \\
+\midrule
+Positive violations (\%) & 46.96 & 81.68 \\
+Negative violations (\%) & 51.09 & 7.85 \\
+Within tolerance (\%) & 1.95 & 10.47 \\
+Mean signed mismatch & -120.10 & 9.28 \\
+\bottomrule
+\end{tabular}
+\endgroup
+\end{table}

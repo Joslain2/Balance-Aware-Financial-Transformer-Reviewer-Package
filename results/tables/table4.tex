@@ -1,0 +1,25 @@
+% Preamble: \usepackage{booktabs,graphicx}
+% Preamble: \usepackage[table]{xcolor}
+\begin{table}[htbp]
+\centering
+\begingroup
+\definecolor{paperGreen}{HTML}{E2F1EA}
+\caption{Native and projected financial outputs, with native latent stability. Service selection uses validation-selected feasibility gates. Native balances are uncorrected model outputs; projected balances are replaced by their accounting-implied values. Results are mean \(\pm\) sample SD over five seeds; bold marks the lowest mean.}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+Model & \shortstack{Balance MAE\\native} & \shortstack{Balance MAE\\projected} & \shortstack{Residual MAE\\native} & \shortstack{Latent accel.\\MSE} \\
+\midrule
+GBDT & 60.31 \(\pm\) 0.44 & \textbf{53.85 \(\pm\) 0.14} & 22.07 \(\pm\) 0.94 & n/a \\
+GRU & 163.19 \(\pm\) 7.69 & 55.66 \(\pm\) 0.39 & 152.80 \(\pm\) 8.89 & 4.07 \(\pm\) 0.64 \\
+Transformer & 163.90 \(\pm\) 12.25 & 55.86 \(\pm\) 0.34 & 150.22 \(\pm\) 13.90 & 25.21 \(\pm\) 1.16 \\
+Time-aware & 155.46 \(\pm\) 6.23 & 56.46 \(\pm\) 0.58 & 139.79 \(\pm\) 7.20 & 25.14 \(\pm\) 1.31 \\
+BAFT latent & \cellcolor{paperGreen}157.61 \(\pm\) 7.24 & 56.25 \(\pm\) 0.52 & \cellcolor{paperGreen}142.81 \(\pm\) 8.31 & \cellcolor{paperGreen}\textbf{2.08 \(\pm\) 0.39} \\
+BAFT accounting & \cellcolor{paperGreen}54.99 \(\pm\) 0.84 & \cellcolor{paperGreen}55.17 \(\pm\) 0.26 & \cellcolor{paperGreen}\textbf{9.43 \(\pm\) 1.37} & 25.96 \(\pm\) 1.30 \\
+BAFT full & \cellcolor{paperGreen}\textbf{54.68 \(\pm\) 0.37} & \cellcolor{paperGreen}55.10 \(\pm\) 0.33 & \cellcolor{paperGreen}9.75 \(\pm\) 0.95 & \cellcolor{paperGreen}2.19 \(\pm\) 0.46 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize Green: a BAFT mean lower than Transformer in the same column (descriptive). Projection changes only balance and zeroes operational residual for all models. GBDT latent acceleration is undefined (n/a).
+\endgroup
+\end{table}

@@ -1,0 +1,47 @@
+{
+  "computed_metric_rows": 1530,
+  "reference_metrics_compared": 1530,
+  "max_metric_absolute_difference": 7.879031556967675e-06,
+  "figures": [
+    {
+      "figure": "baft_ablation_compact.pdf",
+      "matches_original_pixels": true
+    },
+    {
+      "figure": "figure2.pdf",
+      "matches_original_pixels": true
+    },
+    {
+      "figure": "figure3.pdf",
+      "matches_original_pixels": true
+    },
+    {
+      "figure": "signed_mismatches.pdf",
+      "matches_original_pixels": true
+    },
+    {
+      "figure": "baft_training_efficiency_scalability.pdf",
+      "matches_original_pixels": true
+    }
+  ],
+  "code_cells": 17,
+  "table_outputs": 9,
+  "plot_outputs": 5,
+  "errors": 0,
+  "paper_value_differences": [
+    {
+      "Table": "table5",
+      "Row": "Accuracy",
+      "Numeric entry": 5,
+      "Python result": 0.641,
+      "Paper": 0.639
+    },
+    {
+      "Table": "table5",
+      "Row": "FVA",
+      "Numeric entry": 5,
+      "Python result": 0.508,
+      "Paper": 0.507
+    }
+  ]
+}

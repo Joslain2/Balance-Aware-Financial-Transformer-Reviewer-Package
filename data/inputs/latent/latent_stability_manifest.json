@@ -1,0 +1,11 @@
+{
+  "cohort": "Gold-target sequences in the chronological unseen test period",
+  "n_test_sequences": 8850,
+  "definition": {
+    "latent_acceleration_mse": "Mean squared difference between consecutive time-normalized latent velocities; lower is smoother.",
+    "bound_violation_rate": "Fraction of latent transitions whose norm exceeds the balance- and time-dependent allowance Gamma_t; lower is better.",
+    "bound_excess_mse": "Mean squared amount by which a latent transition exceeds Gamma_t; lower is better."
+  },
+  "comparability_note": "All checkpoints are scored with the identical BAFT equations, whether or not those equations were used during training.",
+  "uncertainty_support": "Per-sequence metrics and user codes are saved for paired user-cluster bootstrap intervals."
+}

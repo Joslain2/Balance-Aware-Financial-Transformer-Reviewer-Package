@@ -1,0 +1,6 @@
+Model,Parameters,Time per example (ms)
+Transformer,"30,092",0.972
+Time-aware,"30,156",1.375
+BAFT latent,"30,156",1.421
+BAFT accounting,"30,156",1.232
+BAFT full,"30,156",1.355

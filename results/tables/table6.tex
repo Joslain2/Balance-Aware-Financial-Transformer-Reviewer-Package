@@ -1,0 +1,23 @@
+% Preamble: \usepackage{booktabs,graphicx}
+% Preamble: \usepackage[table]{xcolor}
+\begin{table}[htbp]
+\centering
+\begingroup
+\definecolor{paperGreen}{HTML}{E2F1EA}
+\color{blue}
+\arrayrulecolor{blue}
+\caption{How often accounting mismatches exceed the study’s tolerance and how large they are, for the service selected by each model. Results use the original predicted balances, before automatic accounting correction. All values are averaged over five training runs; percentiles are calculated separately for each run before averaging. Mismatch sizes use the dataset’s monetary units.}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrr}
+\toprule
+Measure & Transformer & BAFT full \\
+\midrule
+Violations (\%) & 97.82 & 89.64 \\
+Residual MAE & 150.22 & 9.75 \\
+95th percentile & 787.64 & 34.94 \\
+99th percentile & 2274.52 & 50.42 \\
+\bottomrule
+\end{tabular}
+\endgroup
+\end{table}

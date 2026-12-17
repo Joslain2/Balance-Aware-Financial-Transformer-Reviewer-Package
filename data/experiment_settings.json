@@ -1,0 +1,45 @@
+{
+  "d_model": 48,
+  "layers": 1,
+  "heads": 4,
+  "batch_size": 512,
+  "learning_rate": 0.0007,
+  "loss_weights": {
+    "direction": 0.12,
+    "amount": 0.12,
+    "fee": 0.04,
+    "balance": 0.1,
+    "accounting": 0.04,
+    "feasibility": 0.05,
+    "smooth": 0.001,
+    "bound": 0.001
+  },
+  "class_weights": [
+    1.145722508430481,
+    0.9245331287384033,
+    0.589407742023468,
+    0.8509171605110168,
+    0.8192399740219116,
+    1.056985855102539,
+    1.5044106245040894,
+    0.959924042224884,
+    0.7169912457466125,
+    1.4318678379058838
+  ],
+  "max_epochs": 8,
+  "patience": 8,
+  "eta_train": 0.0,
+  "history_length": 100,
+  "feed_forward_width": 96,
+  "dropout": 0.1,
+  "weight_decay": 0.0001,
+  "gradient_clip": 2.0,
+  "label_smoothing": 0.01,
+  "optimizer": "AdamW",
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "epsilon": 1e-08,
+  "optimizer_defaults_source": "Recorded Table 2 experiment settings; AdamW defaults in the training protocol."
+}

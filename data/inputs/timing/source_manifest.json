@@ -1,0 +1,142 @@
+{
+  "model_runs/gru_seed20260819.json": {
+    "sha256": "c8216a2302de583677fb02e9a57f343fa566d42f346c5a47e1654121bcae58dc",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/gru_seed20260819.json"
+  },
+  "model_runs/gru_seed20260820.json": {
+    "sha256": "6a5bd2a240c952f9b7a3231ab49e2865b8668bcc4bbdeae7214acf2c5d0172a2",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/gru_seed20260820.json"
+  },
+  "model_runs/gru_seed20260821.json": {
+    "sha256": "c4947a56667ad477e4feada5d72d7f3533b6f107c18ca53c779dbb5a91b8ff6e",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/gru_seed20260821.json"
+  },
+  "model_runs/gru_seed20260822.json": {
+    "sha256": "639e5ccd99f8c7735e9269d9c5f0a3db94cf69e2a4d63d5f24a2cd2783548904",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/gru_seed20260822.json"
+  },
+  "model_runs/gru_seed20260823.json": {
+    "sha256": "acbcc5c23098281fa8d9bae443e41a90e806cd3c6c761b93f06ed68b760d9000",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/gru_seed20260823.json"
+  },
+  "model_runs/transformer_seed20260819.json": {
+    "sha256": "4cfdf03651fc78b2ca36c4a3425be4eaa0456efb06372f541e89e52ca4ca195b",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/transformer_seed20260819.json"
+  },
+  "model_runs/transformer_seed20260820.json": {
+    "sha256": "db2914ff919634cf41e585ddf1c8656aa724bd9529574dc6605e116a6d1cf72a",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/transformer_seed20260820.json"
+  },
+  "model_runs/transformer_seed20260821.json": {
+    "sha256": "f8f4a7deca416f38737bae4d859a0e7d13dc81d523dfa2033b8f9441ac2746b0",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/transformer_seed20260821.json"
+  },
+  "model_runs/transformer_seed20260822.json": {
+    "sha256": "9ebfd5a941d9c35df13954cdf2f8199a826204483d8e64c8878629b09b4092bc",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/transformer_seed20260822.json"
+  },
+  "model_runs/transformer_seed20260823.json": {
+    "sha256": "fb8fc00ebc8d3c15709a9635cf48defd9ef8170d76bff0b9df742a7597b73886",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/transformer_seed20260823.json"
+  },
+  "model_runs/time_transformer_seed20260819.json": {
+    "sha256": "211f781944a464947447e7c4d746b5cb7ad6627bd9eb09d00a38175f33e7e19f",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/time_transformer_seed20260819.json"
+  },
+  "model_runs/time_transformer_seed20260820.json": {
+    "sha256": "3854cde50e82475eda6c7ecda9ce743469e21b772ed56dda33651d15e06bc007",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/time_transformer_seed20260820.json"
+  },
+  "model_runs/time_transformer_seed20260821.json": {
+    "sha256": "9ac6845f1ec0623645b38b298e32989ee828b0643ae6628c675201e1a33ff855",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/time_transformer_seed20260821.json"
+  },
+  "model_runs/time_transformer_seed20260822.json": {
+    "sha256": "aa8a9d718f5cc1eaa95b90330eea80f24b6adbf85c6801350f251a092dcb0c71",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/time_transformer_seed20260822.json"
+  },
+  "model_runs/time_transformer_seed20260823.json": {
+    "sha256": "42891c94583bab32c758ca2f25fdf84b74e9cd410e75c72622201506ec08fab5",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/time_transformer_seed20260823.json"
+  },
+  "model_runs/baft_latent_seed20260819.json": {
+    "sha256": "8bce260277193e8addd2a0829301d866c14bffe10bf960f95ed4479fd6a25623",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/baft_latent_seed20260819.json"
+  },
+  "model_runs/baft_latent_seed20260820.json": {
+    "sha256": "bbd0cc674ab1e80fb2d98bb7208eef36451366b56cf0d258ec00f952f41a5725",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/baft_latent_seed20260820.json"
+  },
+  "model_runs/baft_latent_seed20260821.json": {
+    "sha256": "5076adfac3b4d4060a4b3128562b7c98379910d3778a848e7974154d146185ee",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/baft_latent_seed20260821.json"
+  },
+  "model_runs/baft_latent_seed20260822.json": {
+    "sha256": "4a8fcb7999ac7b41365d159d887be735471213796e35cd7e4a4d012f5fc0da8d",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/baft_latent_seed20260822.json"
+  },
+  "model_runs/baft_latent_seed20260823.json": {
+    "sha256": "34b7f8ea7ce1ea32c918a20d859d02ef18f58b5090a9ca2516fbdc8d0eff2276",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/baft_latent_seed20260823.json"
+  },
+  "model_runs/baft_accounting_seed20260819.json": {
+    "sha256": "ef58b662ebb1cd99d32f7806fa33d9c3a0ad9fdf2efb6989f9dd4868022ad59a",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/baft_accounting_seed20260819.json"
+  },
+  "model_runs/baft_accounting_seed20260820.json": {
+    "sha256": "372edc19258aff12668b27ec382d5eb6a75ad4c25a080e21160325d10d63cc76",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/baft_accounting_seed20260820.json"
+  },
+  "model_runs/baft_accounting_seed20260821.json": {
+    "sha256": "ba8a8c5765853b5710d0bb6554ae8183d391af7db94e9238abc9003cced9472f",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/baft_accounting_seed20260821.json"
+  },
+  "model_runs/baft_accounting_seed20260822.json": {
+    "sha256": "efe9601c6ebbf6d333c6b593b64a5999a77369e238b87833d44831a5e9aec834",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/baft_accounting_seed20260822.json"
+  },
+  "model_runs/baft_accounting_seed20260823.json": {
+    "sha256": "a7ffe074e77c7428567676fc129880ed990dc12b72952496292d61bf35568ae1",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/baft_accounting_seed20260823.json"
+  },
+  "model_runs/baft_full_seed20260819.json": {
+    "sha256": "79a0140028fe9b33ece6ee26a4b8e43e723f556c0d8f60c71b5b4114ee65ae38",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/baft_full_seed20260819.json"
+  },
+  "model_runs/baft_full_seed20260820.json": {
+    "sha256": "cdca6c556e2a4d99c529dd0951a85e2b08cc3d8795706d977d0c690d46d5d9ac",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/baft_full_seed20260820.json"
+  },
+  "model_runs/baft_full_seed20260821.json": {
+    "sha256": "0cc5d2bb33c97c2ac584bf3eba1baba9e4e578fc5b5ff44b2ae90aedc0c355bf",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/baft_full_seed20260821.json"
+  },
+  "model_runs/baft_full_seed20260822.json": {
+    "sha256": "43f11940b60b2ac6bba82e37db7012531d833e19b75168f5924b9f4a8c9cd3e2",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/baft_full_seed20260822.json"
+  },
+  "model_runs/baft_full_seed20260823.json": {
+    "sha256": "f063e09cd82ac9b2fcd8c48fda5faac64da4fb902a0ea00376f1b19f530e8b7c",
+    "original_path": "runs/reproduction_20260918/regenerated/model_runs/baft_full_seed20260823.json"
+  },
+  "epoch_metrics_long.csv": {
+    "sha256": "4b46d5b93e7be7b085604d4a6734f8595974a25460882d32c1ca02e116dd7cdf",
+    "original_path": "evidence/replication_audit/epoch_export/epoch_metrics_long.csv"
+  },
+  "train_gold_neural.py": {
+    "sha256": "92439d775c9f0a3faad760459914b036a5f9068016b0b26f5888c967679a0312",
+    "original_path": "src/baft/train_gold_neural.py"
+  },
+  "paper.json": {
+    "sha256": "751868a6e69f9c4b8ef46e1e64814ac3a48cc4387c478d3232d0ef5ec53e9288",
+    "original_path": "configs/paper.json"
+  },
+  "executed_core_environment.json": {
+    "sha256": "1193a5c3fa628f495e3d56cd1b6c8497e3ccff45fcf14b36d80736b626af6aaf",
+    "original_path": "evidence/replication_audit/executed_core_environment.json"
+  },
+  "continuation_environment_20260919.json": {
+    "sha256": "06b62ad1eaa942a1382e9cf054cda7173ddddee9e6ad1be12e08761b830d10d9",
+    "original_path": "evidence/replication_audit/continuation_environment_20260919.json"
+  }
+}

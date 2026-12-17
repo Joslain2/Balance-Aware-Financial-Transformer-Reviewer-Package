@@ -1,0 +1,24 @@
+% Preamble: \usepackage{booktabs,graphicx}
+% Preamble: \usepackage[table]{xcolor}
+\begin{table}[htbp]
+\centering
+\begingroup
+\definecolor{paperGreen}{HTML}{E2F1EA}
+\color{blue}
+\arrayrulecolor{blue}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrr}
+\toprule
+Model & Parameters & Time per example (ms) \\
+\midrule
+Transformer & 30,092 & 0.972 \\
+Time-aware & 30,156 & 1.375 \\
+BAFT latent & 30,156 & 1.421 \\
+BAFT accounting & 30,156 & 1.232 \\
+BAFT full & 30,156 & 1.355 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize Recorded inference times on an AMD EPYC 9V74 CPU using eight threads and batch size one. Each run used 256 examples, one warm-up and five timed repeats. Values are medians across five seeds of the per-seed median repeat times per example.
+\endgroup
+\end{table}

@@ -1,0 +1,100 @@
+{
+  "source_cleaning_metadata": "/workspace/scratch/9d8c3ff4f50e/output/baft_reproduction_audit/baft_research_repository/runs/reproduction_20260918/cleaned/cleaning_metadata.json",
+  "cleaned_transactions": 3134000,
+  "sequences": 56357,
+  "history_length": 100,
+  "input_services": [
+    "Airtime Purchase",
+    "B2C Payment",
+    "Bulk Payment",
+    "Buy Bundles",
+    "Cash In",
+    "Cash out",
+    "Customer Merchant Payment",
+    "Customer selling and buying dollar IN",
+    "Customer selling and buying dollar OUT",
+    "IMT Receive Money",
+    "Wallet to Bank",
+    "PayBillTransaction",
+    "Send Money",
+    "__MISSING__",
+    "__OTHER__"
+  ],
+  "target_services": [
+    "Airtime Purchase",
+    "B2C Payment",
+    "Buy Bundles",
+    "Cash In",
+    "Cash out",
+    "Customer selling and buying dollar IN",
+    "Customer selling and buying dollar OUT",
+    "PayBillTransaction",
+    "Send Money",
+    "__OTHER__"
+  ],
+  "tabs": [
+    "credit",
+    "debit"
+  ],
+  "debit_id": 1,
+  "numeric_features": [
+    "log_amount",
+    "log_fee",
+    "signed_log_balance",
+    "log_gap_seconds",
+    "log_service_recency_seconds",
+    "hour_sin",
+    "hour_cos"
+  ],
+  "normalization": "input statistics from training-period transactions only; target statistics from Gold training targets only",
+  "split_counts_all": {
+    "train": 28420,
+    "validation": 13120,
+    "test": 14817
+  },
+  "split_counts_gold": {
+    "train": 19271,
+    "validation": 8005,
+    "test": 8850
+  },
+  "split_counts_strict_gold": {
+    "train": 8608,
+    "validation": 3244,
+    "test": 3260
+  },
+  "target_vocabulary_rule": "retain named services with at least 100 Gold training targets; combine the remainder as __OTHER__",
+  "expected_sequences_guard": 56357,
+  "gold_training_class_counts_before_target_collapse": {
+    "Airtime Purchase": 544,
+    "B2C Payment": 1283,
+    "Bulk Payment": 10,
+    "Buy Bundles": 7767,
+    "Cash In": 1788,
+    "Cash out": 2081,
+    "Customer Merchant Payment": 80,
+    "Customer selling and buying dollar IN": 751,
+    "Customer selling and buying dollar OUT": 183,
+    "IMT Receive Money": 49,
+    "Wallet to Bank": 44,
+    "PayBillTransaction": 1104,
+    "Send Money": 3547,
+    "__MISSING__": 0,
+    "__OTHER__": 40
+  },
+  "gold_training_class_counts": {
+    "Airtime Purchase": 544,
+    "B2C Payment": 1283,
+    "Buy Bundles": 7767,
+    "Cash In": 1788,
+    "Cash out": 2081,
+    "Customer selling and buying dollar IN": 751,
+    "Customer selling and buying dollar OUT": 183,
+    "PayBillTransaction": 1104,
+    "Send Money": 3547,
+    "__OTHER__": 223
+  },
+  "user_codes": 9885,
+  "target_is_strictly_after_history": true,
+  "target_order_interpretation": "Strictly later event index; equal timestamps may occur after within-timestamp ordering",
+  "future_data_used_for_normalization_or_vocabulary": false
+}

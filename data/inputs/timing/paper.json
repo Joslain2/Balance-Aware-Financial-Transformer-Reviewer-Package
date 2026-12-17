@@ -1,0 +1,31 @@
+{
+  "name": "paper",
+  "purpose": "Reproduction of the seven-model, five-seed study protocol using the authorized source archive.",
+  "paper_protocol": true,
+  "stages": ["clean", "validate", "cache", "train", "predictions", "latent", "evidence"],
+  "models": ["aggregate_gbdt", "gru", "transformer", "time_transformer", "baft_latent", "baft_accounting", "baft_full"],
+  "seeds": [20260819, 20260820, 20260821, 20260822, 20260823],
+  "threads": 8,
+  "cleaning": {"min_train_service_count": 4200},
+  "cache": {"expected_sequences": 56357, "min_gold_train_target_count": 100},
+  "training": {
+    "epochs": 8,
+    "patience": 8,
+    "batch_size": 512,
+    "d_model": 48,
+    "layers": 1,
+    "learning_rate": 0.0007,
+    "eta_train": 0.2
+  },
+  "predictions": {"batch_size": 1024, "expected_test_count": 8850},
+  "latent": {"batch_size": 256},
+  "evidence": {"bootstrap_iterations": 5000, "bootstrap_seed": 20260908},
+  "inference_benchmark": {"batch_size": 1024, "warmup": 1, "repeats": 5, "batch1_samples": 256},
+  "training_benchmark": {
+    "models": ["aggregate_gbdt", "gru", "transformer", "baft_full"],
+    "seed": 20260908,
+    "epochs": 8,
+    "patience": 8,
+    "batch_size": 512
+  }
+}

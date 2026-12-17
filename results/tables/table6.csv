@@ -1,0 +1,5 @@
+Measure,Transformer,BAFT full
+Violations (%),97.82,89.64
+Residual MAE,150.22,9.75
+95th percentile,787.64,34.94
+99th percentile,2274.52,50.42

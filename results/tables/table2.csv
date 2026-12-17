@@ -1,0 +1,7 @@
+Setting,Value
+History / hidden width / layers,100 / 48 / 1
+Attention heads / feed-forward width / dropout,4 / 96 / 0.10
+Optimizer / learning rate / weight decay,AdamW / 7 × 10⁻⁴ / 10⁻⁴
+"Adam (β₁, β₂) / ε","(0.9, 0.999) / 10⁻⁸"
+Batch size / epochs / gradient-norm clipping,512 / 8 / 2.0
+Service-label smoothing / independent seeds,0.01 / 5

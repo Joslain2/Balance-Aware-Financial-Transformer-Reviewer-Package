@@ -1,0 +1,21 @@
+% Preamble: \usepackage{booktabs,graphicx}
+% Preamble: \usepackage[table]{xcolor}
+\begin{table}[htbp]
+\centering
+\begingroup
+\definecolor{paperGreen}{HTML}{E2F1EA}
+\color{blue}
+\arrayrulecolor{blue}
+\caption{Financial checks for candidates other than the observed service, before automatic balance correction. Values are means over five training runs. All nine non-target candidates per history are equally weighted. Unaffordable rates use all non-target candidates as the denominator; predicted credits are treated as feasible.}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrr}
+\toprule
+Measure & Transformer & BAFT full \\
+\midrule
+Accounting residual MAE & 173.70 & 15.04 \\
+Unaffordable candidates (\%) & 11.28 & 18.43 \\
+\bottomrule
+\end{tabular}
+\endgroup
+\end{table}

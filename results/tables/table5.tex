@@ -1,0 +1,23 @@
+% Preamble: \usepackage{booktabs,graphicx}
+% Preamble: \usepackage[table]{xcolor}
+\begin{table}[htbp]
+\centering
+\begingroup
+\definecolor{paperGreen}{HTML}{E2F1EA}
+\caption{Paired effects: BAFT full minus Transformer.}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+Endpoint & \(\Delta\) & User-clustered 95\% CI & \(d_z\) & Adjusted p \\
+\midrule
+Accuracy & -0.066 & [-0.343, 0.204] & -0.18 & 0.641 \\
+FVA & +0.176 & [-0.126, 0.485] & 0.26 & 0.508 \\
+\cellcolor{paperGreen}\textbf{Residual MAE} & \cellcolor{paperGreen}\textbf{-140.47} & \cellcolor{paperGreen}\textbf{[-154.44, -128.02]} & \cellcolor{paperGreen}-10.38 & \cellcolor{paperGreen}\textbf{0.0012} \\
+\cellcolor{paperGreen}\textbf{Balance MAE} & \cellcolor{paperGreen}\textbf{-109.23} & \cellcolor{paperGreen}\textbf{[-122.30, -97.83]} & \cellcolor{paperGreen}-9.18 & \cellcolor{paperGreen}\textbf{0.0012} \\
+\cellcolor{paperGreen}\textbf{Latent accel. MSE} & \cellcolor{paperGreen}\textbf{-23.02} & \cellcolor{paperGreen}\textbf{[-24.35, -21.81]} & \cellcolor{paperGreen}-16.95 & \cellcolor{paperGreen}\textbf{0.0012} \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize Green rows: favorable BAFT effects with Holm-adjusted p < 0.05 and 95\% CI excluding zero. Accuracy/FVA use percentage points. Holm covers six endpoints, including bound excess; Cohen’s \(d_z\) is the mean BAFT-minus-Transformer difference across five paired training seeds divided by the sample standard deviation of those differences. It is calculated across training runs, rather than across users.
+\endgroup
+\end{table}

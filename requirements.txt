@@ -1,0 +1,12 @@
+# Versions used to execute and verify this notebook.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+matplotlib==3.10.8
+matplotlib-inline==0.2.2
+pyarrow==25.0.1
+ipython==9.17.1
+nbformat==5.11.1
+reportlab==4.4.9
+pymupdf==1.26.6

@@ -1,0 +1,5 @@
+Measure,Transformer,BAFT full
+Positive violations (%),46.96,81.68
+Negative violations (%),51.09,7.85
+Within tolerance (%),1.95,10.47
+Mean signed mismatch,-120.10,9.28
